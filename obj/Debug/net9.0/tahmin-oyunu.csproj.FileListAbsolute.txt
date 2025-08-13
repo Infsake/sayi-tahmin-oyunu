@@ -1,0 +1,14 @@
+C:\Users\gsm\Desktop\tahmin-oyunu\bin\Debug\net9.0\tahmin-oyunu.exe
+C:\Users\gsm\Desktop\tahmin-oyunu\bin\Debug\net9.0\tahmin-oyunu.deps.json
+C:\Users\gsm\Desktop\tahmin-oyunu\bin\Debug\net9.0\tahmin-oyunu.runtimeconfig.json
+C:\Users\gsm\Desktop\tahmin-oyunu\bin\Debug\net9.0\tahmin-oyunu.dll
+C:\Users\gsm\Desktop\tahmin-oyunu\bin\Debug\net9.0\tahmin-oyunu.pdb
+C:\Users\gsm\Desktop\tahmin-oyunu\obj\Debug\net9.0\tahmin-oyunu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gsm\Desktop\tahmin-oyunu\obj\Debug\net9.0\tahmin-oyunu.AssemblyInfoInputs.cache
+C:\Users\gsm\Desktop\tahmin-oyunu\obj\Debug\net9.0\tahmin-oyunu.AssemblyInfo.cs
+C:\Users\gsm\Desktop\tahmin-oyunu\obj\Debug\net9.0\tahmin-oyunu.csproj.CoreCompileInputs.cache
+C:\Users\gsm\Desktop\tahmin-oyunu\obj\Debug\net9.0\tahmin-oyunu.dll
+C:\Users\gsm\Desktop\tahmin-oyunu\obj\Debug\net9.0\refint\tahmin-oyunu.dll
+C:\Users\gsm\Desktop\tahmin-oyunu\obj\Debug\net9.0\tahmin-oyunu.pdb
+C:\Users\gsm\Desktop\tahmin-oyunu\obj\Debug\net9.0\tahmin-oyunu.genruntimeconfig.cache
+C:\Users\gsm\Desktop\tahmin-oyunu\obj\Debug\net9.0\ref\tahmin-oyunu.dll
